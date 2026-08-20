@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Financial Freedom Starts With Financial Literacy / Marina Soicher</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Montserrat:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --pearl: #FAF8F5;
+    --pearl-deep: #F2EDE5;
+    --cacao: #2E1B14;
+    --cacao-soft: #4A3329;
+    --cacao-muted: #7A6359;
+    --espresso: #180D00;
+    --sky: #ABCDDD;
+    --sky-light: #DCE9F0;
+    --sky-deep: #7FA8BD;
+    --honey: #CEA435;
+    --honey-light: #F2E5BE;
+    --honey-deep: #A8851F;
+    --rule: #DDD2BF;
+  }
+
+  body {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--cacao);
+    background: var(--pearl);
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 48px 64px 80px;
+  }
+
+  @media print {
+    body { padding: 36px; font-size: 13px; background: #fff; }
+    h2 { page-break-before: always; }
+    .cover, h2:first-of-type { page-break-before: avoid; }
+    .callout { page-break-inside: avoid; }
+  }
+
+  .cover {
+    text-align: center;
+    padding: 44px 0 20px;
+    margin-bottom: 20px;
+    position: relative;
+  }
+  .cover::after {
+    content: "";
+    display: block;
+    width: 80px;
+    height: 1px;
+    background: var(--sky-deep);
+    margin: 16px auto 0;
+  }
+  .cover .eyebrow {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--honey-deep);
+    margin-bottom: 24px;
+    font-weight: 500;
+  }
+  .cover h1 {
+    font-family: 'Forum', Georgia, serif;
+    font-size: 50px;
+    font-weight: 400;
+    color: var(--cacao);
+    line-height: 1.08;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    text-transform: uppercase;
+  }
+  .cover .byline {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10.5px;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--cacao-soft);
+    margin-bottom: 22px;
+    font-weight: 500;
+  }
+  .cover .subtitle {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 22px;
+    color: var(--cacao-soft);
+    margin: 0 auto 24px;
+    font-style: italic;
+    font-weight: 300;
+    max-width: 560px;
+    line-height: 1.5;
+  }
+
+  h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--sky-deep);
+    margin: 48px 0 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+    font-weight: 600;
+  }
+  h3 {
+    font-family: 'Forum', Georgia, serif;
+    font-size: 28px;
+    font-weight: 400;
+    color: var(--cacao);
+    margin: 28px 0 10px;
+    line-height: 1.3;
+    letter-spacing: 0.5px;
+  }
+  p { margin-bottom: 12px; color: var(--cacao); font-size: 16px; }
+  strong { color: var(--cacao); font-weight: 600; }
+  em { color: var(--cacao-soft); font-style: italic; }
+  a { color: var(--sky-deep); }
+
+  .lead {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--cacao);
+    font-style: italic;
+    font-weight: 300;
+    margin-bottom: 22px;
+    padding-left: 22px;
+    border-left: 2px solid var(--sky);
+  }
+
+  .callout {
+    border-left: 2px solid var(--honey-deep);
+    background: var(--honey-light);
+    padding: 18px 22px;
+    margin: 20px 0;
+    border-radius: 0 4px 4px 0;
+  }
+  .callout > strong:first-child {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    color: var(--honey-deep);
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+  .callout p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.65;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  .ornament {
+    text-align: center;
+    margin: 40px 0;
+    color: var(--sky-deep);
+    font-family: 'Forum', serif;
+    font-size: 22px;
+    letter-spacing: 14px;
+  }
+
+  .footer {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--rule);
+    text-align: center;
+  }
+  .footer-meta {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9.5px;
+    letter-spacing: 1.8px;
+    text-transform: uppercase;
+    color: var(--cacao-muted);
+    margin-top: 10px;
+  }
+</style>
+</head>
+<body>
+
+<div class="cover">
+  <div class="eyebrow">A gift from Marina</div>
+  <h1>Financial Freedom Starts With Financial Literacy</h1>
+  <div class="byline">Notes by Marina Soicher</div>
+  <p class="subtitle">The money lessons that changed everything for me, from going deep into Dr. John Demartini's Financial Mastery work.</p>
+</div>
+
+<h2>A note from me</h2>
+<p>Hey,</p>
+<p>If you've ever said <em>"I want financial freedom"</em> but didn't actually know what that meant, or how to make it real, I get it. I've been there too.</p>
+<p>That's part of why I launched my business 6 years ago, and why I recently went deep into Dr. John Demartini's Financial Mastery teachings. His work shifted how I think about money, wealth, and freedom in a way no other resource ever has.</p>
+<p>Financial independence isn't just a dream. It's a measurable outcome you can build toward with clarity, discipline, and the right foundation. These are the lessons that helped me get to the point where I didn't just reach financial freedom, I <strong>understood</strong> it. And now I want to pass that clarity on to you.</p>
+<p>-Marina</p>
+
+<h2>01 / Wealth starts with your values</h2>
+<p class="lead">Wealth isn't stored in your bank account first. It's stored in your values.</p>
+<p>Dr. Demartini teaches that wealth means wholeness and wellbeing, and it gets built according to what you truly value. Fewer than 1 percent of people are truly financially independent, and the difference isn't luck or income. It's whether building wealth actually ranks high in their life. The beautiful part: you can deliberately raise it in your value system, starting today.</p>
+<div class="callout">
+  <strong>Try this</strong>
+  <p>Write down your top 5 priorities in life, the real ones your time and money already flow toward. Notice where building wealth sits. If it's not on the list, that's not a failure, it's your starting point.</p>
+</div>
+
+<h2>02 / Give freedom a number</h2>
+<p class="lead">You can't reach a goal you've never defined.</p>
+<p>Financial independence has a real definition: enough money in assets that the return on those assets covers your life's expenses. Know your assets, know your liabilities, know your net worth, and define your number. Then map the shortfall between where you are and where that number is, and build a strategy to close it. The number stops being scary the moment it stops being vague.</p>
+<div class="callout">
+  <strong>Try this</strong>
+  <p>Take what your ideal, secure life costs per month. Multiply it by 12 for your year, then by 10. That's your financial independence number, the amount in assets where a healthy return (Dr. Demartini teaches 8 to 10 percent a year) pays for your life on its own.</p>
+</div>
+
+<h2>03 / Emotions destroy wealth, strategy builds it</h2>
+<p class="lead">Money flows to the people who manage it calmly.</p>
+<p>Getting rich quick is a fantasy, and fantasies push the real goal further away. Wealth gets built when you turn the fantasy into a strategy: objective, patient, focused on serving. Guilt and shame are two of the biggest blockers, so drop them at the door. Stay steady, stay unemotional about the numbers, and let the plan do the heavy lifting.</p>
+<div class="callout">
+  <strong>Try this</strong>
+  <p>Next time you make a money decision, ask one question first: is this coming from my strategy or from my emotions? Just noticing the difference changes the decision.</p>
+</div>
+
+<h2>04 / Pay yourself first</h2>
+<p class="lead">Wealthy people don't save what's left. They save first, then live on the rest.</p>
+<p>Dr. Demartini calls it FAST: Forced Automated Savings Technique. Don't raise your lifestyle until you've raised your savings to match, automate the saving so willpower never gets a vote, and protect it. Money you never see is money you never spend, and it quietly becomes the foundation everything else gets built on.</p>
+<div class="callout">
+  <strong>Try this</strong>
+  <p>Set up one automatic transfer that moves the day money lands, even if it's $20. The amount matters less than the automation. You can grow it as you grow.</p>
+</div>
+
+<h2>05 / Compound interest, the eighth wonder</h2>
+<p class="lead">Small amounts, left alone, grow on their own growth.</p>
+<p>Money you put away earns a return, then that return earns a return, and the curve bends faster than feels possible. This is why starting small today beats starting big someday. And watch out for the trap on the other side: as income grows, lifestyle wants to grow with it. Value your set point, let your assets climb first, and money starts buying you options and wellbeing instead of just more stuff.</p>
+<div class="callout">
+  <strong>Try this</strong>
+  <p>Find a compound interest calculator and put in a small monthly amount for 10, 20, and 30 years. Let the numbers surprise you. That feeling is the reason to start this week.</p>
+</div>
+
+<h2>06 / The six traits of wealthy people</h2>
+<p class="lead">Wealth is built, not wished for.</p>
+<p>Across his work, Dr. Demartini names what people who built real wealth have in common. They built or owned an asset that could grow. They ran it well. They saved a growing percentage of everything that came in. They leveraged wisely instead of recklessly. They replaced active income with passive income <strong>before</strong> upgrading their lifestyle. And they invested in a legacy bigger than themselves. None of those six require being special. Every one of them is a choice.</p>
+<div class="callout">
+  <strong>Try this</strong>
+  <p>Read the six again slowly and circle the one you're furthest from. That one is your next season of growth.</p>
+</div>
+
+<div class="ornament">&middot; &middot; &middot;</div>
+
+<h2>A final takeaway</h2>
+<p>This work changed the way I see money. It gave me the tools to build wealth with clarity and long-term vision, not just for me, but for my family.</p>
+<p>Real freedom comes from <em>understanding</em> your money, not just making it. So please don't overlook this topic. Keep learning, a little at a time, and if you want to go deeper into Dr. Demartini's teaching, his free <a href="https://www.youtube.com/playlist?list=PLZxeB_jDW6zNgr_tkrddaCEbCVcr6w1mn">wealth-building playlist on YouTube</a> is a wonderful place to start.</p>
+<p>You'll thank me later.</p>
+<p>Love, Marina</p>
+
+<div style="text-align: center; margin: 8px 0 0;">
+  <img src="email-signature.png" alt="Marina Soicher" style="width: 130px; height: auto; opacity: 0.95;">
+</div>
+<div class="footer">
+  <div class="footer-meta">Financial Freedom Starts With Financial Literacy &middot; Notes by Marina Soicher</div>
+</div>
+
+</body>
+</html>
